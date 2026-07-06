@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1e1e2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#names{
+    position: fixed;
+    top: 5px;
+    left: 5px;
+    text-align: center;
+    color: aqua;
+    text-transform: uppercase;
+    text-shadow: #1e1e2f;
+    font-weight: bold;
+}
+#clear{
+    position: fixed;
+    top: 50px;
+    left : 5px;
+    background-color: aqua;
+    width: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#result{
+    position: fixed;
+    color: red;
+    top: 50px;
+    right: 20px;
+    text-transform: uppercase;
+}
+
+.game {
+    width: 280px;
+    text-align: center;
+}
+
+.title {
+    background: linear-gradient(90deg, #ff3c3c, #ff6b6b);
+    color: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+
+.title span {
+    color: #ffd43b;
+}
+
+.square {
+    width: 90px;
+    height: 90px;
+    float: left;
+    margin: 1.5px;
+    background: #ff4d4d;
+    border-radius: 12px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+
+    transition: .25s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .3);
+}
+
+.square:hover {
+    background: #ff7070;
+    transform: scale(1.05);
+}
+
+.square:active {
+    transform: scale(.95);
+}
+
